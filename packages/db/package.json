@@ -1,0 +1,13 @@
+{
+  "name": "@caspally/db",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Database access for Caspally: PostgreSQL in production, PGlite for local development and tests, plus the migration runner.",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": {
+    "@electric-sql/pglite": "0.3.16",
+    "pg": "8.23.1"
+  }
+}
