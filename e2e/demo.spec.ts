@@ -28,12 +28,13 @@ test('a week goes from confirmed totals to a sent payment, all inside one file',
   await expect(confirm).toHaveCount(0);
 
   await signInAs(page, 'Sam');
-  const notes = main.getByPlaceholder('Note (required)');
+  const flagged = page.getByRole('region', { name: 'Flagged payments' });
+  const notes = flagged.getByPlaceholder('Note (required)');
   await expect(notes).toHaveCount(6);
   for (let left = 6; left > 0; left--) {
     await notes.first().fill('Checked with the lead');
     // The first flag is a missing payout account, which can only be held.
-    await main.getByRole('button', { name: left === 6 ? 'Hold' : 'Include', exact: true }).first().click();
+    await flagged.getByRole('button', { name: left === 6 ? /^Hold / : /^Include / }).first().click();
     await expect(notes).toHaveCount(left - 1);
   }
   await main.getByRole('button', { name: /^Approve batch: pay 9 contractors/ }).click();
