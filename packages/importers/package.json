@@ -1,0 +1,14 @@
+{
+  "name": "@caspally/importers",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Imports tracked time from Hubstaff and review history from the review spreadsheet, and links time to tasks.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@caspally/db": "*"
+  }
+}
