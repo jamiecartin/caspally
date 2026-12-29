@@ -1,0 +1,27 @@
+{
+  "name": "@caspally/api",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Caspally HTTP API: review queue, review decisions, auto-QA results, task intake and the weekly pay run.",
+  "type": "module",
+  "exports": {
+    ".": "./src/server.ts",
+    "./auth": "./src/auth.ts",
+    "./seed": "./src/seed.ts"
+  },
+  "scripts": {
+    "dev": "node --watch src/main.ts",
+    "start": "node src/main.ts"
+  },
+  "dependencies": {
+    "@caspally/db": "*",
+    "@caspally/importers": "*",
+    "@caspally/notify": "*",
+    "@caspally/pay-engine": "*",
+    "@caspally/payouts": "*",
+    "@caspally/payrun": "*",
+    "@caspally/workflow": "*",
+    "fastify": "5.12.8"
+  }
+}
