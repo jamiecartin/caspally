@@ -1,0 +1,33 @@
+{
+  "_comment": "Copy to config/spreadsheet-map.json and edit to match the review spreadsheet's column headers exactly. Export the sheet as CSV before importing.",
+  "columns": {
+    "externalRef": "Task ID",
+    "contractorEmail": "Email",
+    "project": "Project",
+    "workDate": "Date",
+    "claimedHours": "Hours",
+    "status": "Status",
+    "reviewer": "Reviewer",
+    "decidedAt": "Reviewed At",
+    "reason": "Rejection Reason",
+    "note": "Notes"
+  },
+  "projects": {
+    "Atlas Rating": "atlas",
+    "Cedar Transcription": "cedar",
+    "Delta Writing": "delta"
+  },
+  "statuses": {
+    "approved": ["Approved", "Paid"],
+    "rejected": ["Rejected"],
+    "pending": ["", "Pending", "In Review"]
+  },
+  "reasons": {
+    "Did not follow guidelines": "guidelines",
+    "Incomplete": "incomplete",
+    "Low quality": "quality",
+    "Duplicate": "duplicate",
+    "Off task": "off_task"
+  },
+  "dateFormat": "MM/DD/YYYY"
+}

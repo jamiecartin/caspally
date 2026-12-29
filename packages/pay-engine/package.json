@@ -1,0 +1,9 @@
+{
+  "name": "@caspally/pay-engine",
+  "version": "0.4.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Pure pay calculation for Caspally: pay models, review gating, rollover, bonuses and exception flags. No I/O.",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" }
+}

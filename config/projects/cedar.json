@@ -1,0 +1,12 @@
+{
+  "id": "cedar",
+  "name": "Cedar",
+  "work": "Audio transcription",
+  "lead": "Example project lead",
+  "payTerms": [
+    { "id": "cedar-2026-01", "effectiveFrom": "2026-01-01T00:00:00Z", "model": { "type": "per_task", "perTask": "18.00" } }
+  ],
+  "review": { "autoApproveScore": 92, "spotCheckPercent": 5, "escalateAfterDays": 14 },
+  "tracking": { "screenshotWindowMinutes": 5, "screenshotRetentionDays": 90 },
+  "signedOff": { "by": null, "date": null }
+}

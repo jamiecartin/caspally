@@ -1,0 +1,8 @@
+{
+  "_comment": "Copy to config/hubstaff.json. Maps Hubstaff project ids to Caspally project ids. Members are matched to contractors by email automatically. The access token and organization id come from the HUBSTAFF_ACCESS_TOKEN and HUBSTAFF_ORG_ID environment variables, never from this file.",
+  "projects": {
+    "70000": "atlas",
+    "70001": "cedar",
+    "70002": "delta"
+  }
+}

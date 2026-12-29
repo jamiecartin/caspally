@@ -1,0 +1,4 @@
+{
+  "_comment": "Packages whose license is not on the approved list but was checked by a person and accepted. Each entry: { \"package\": \"name@version\", \"license\": \"SPDX\", \"approvedBy\": \"name\", \"date\": \"YYYY-MM-DD\", \"reason\": \"...\" }. Copyleft licenses are never approved.",
+  "exceptions": []
+}

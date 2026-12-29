@@ -1,0 +1,33 @@
+{
+  "_comment": "Example replay file with made-up people. Replace with a real past week: tasks and review decisions exported from Hubstaff and the review spreadsheet, and the totals finance paid. Rates come from config/projects. Expected totals are in cents.",
+  "input": {
+    "runId": "2026-W51",
+    "periodStart": "2026-12-14T00:00:00Z",
+    "cutoff": "2026-12-22T23:59:59Z",
+    "contractors": [
+      { "id": "C-1001", "payout": { "rail": "paypal", "verified": true }, "taxFormComplete": true, "fourWeekAverageCents": 15000 },
+      { "id": "C-1002", "payout": { "rail": "stripe", "verified": true }, "taxFormComplete": true, "fourWeekAverageCents": 6000 },
+      { "id": "C-1003", "payout": { "rail": "paypal", "verified": true }, "taxFormComplete": true, "fourWeekAverageCents": 30000 }
+    ],
+    "bonuses": [
+      { "id": "B-104", "projectId": "atlas", "status": "approved", "startsAt": "2026-12-14T00:00:00Z", "endsAt": "2026-12-21T00:00:00Z", "capCents": 300000, "rule": { "template": "hourly_uplift", "centsPerHour": 400 } }
+    ],
+    "tasks": [
+      { "id": "T-1", "projectId": "atlas", "contractorId": "C-1001", "workedAt": "2026-12-15T09:00:00Z", "trackedSeconds": 23400, "activityPercent": 74, "status": "approved", "reviewedAt": "2026-12-16T10:00:00Z" },
+      { "id": "T-2", "projectId": "atlas", "contractorId": "C-1001", "workedAt": "2026-12-16T09:00:00Z", "trackedSeconds": 7200, "activityPercent": 61, "status": "rejected", "reviewedAt": "2026-12-17T10:00:00Z" },
+      { "id": "T-3", "projectId": "atlas", "contractorId": "C-1001", "workedAt": "2026-12-19T09:00:00Z", "trackedSeconds": 5400, "activityPercent": 80, "status": "submitted" },
+      { "id": "T-4", "projectId": "cedar", "contractorId": "C-1002", "workedAt": "2026-12-14T13:00:00Z", "trackedSeconds": 1800, "activityPercent": 88, "status": "auto_approved", "reviewedAt": "2026-12-14T13:40:00Z" },
+      { "id": "T-5", "projectId": "cedar", "contractorId": "C-1002", "workedAt": "2026-12-15T13:00:00Z", "trackedSeconds": 2400, "activityPercent": 79, "status": "approved", "reviewedAt": "2026-12-18T08:00:00Z" },
+      { "id": "T-6", "projectId": "cedar", "contractorId": "C-1002", "workedAt": "2026-12-16T13:00:00Z", "trackedSeconds": 2100, "activityPercent": 83, "status": "auto_approved", "reviewedAt": "2026-12-16T13:31:00Z" },
+      { "id": "T-7", "projectId": "cedar", "contractorId": "C-1002", "workedAt": "2026-12-17T13:00:00Z", "trackedSeconds": 2600, "activityPercent": 70, "status": "rejected", "reviewedAt": "2026-12-18T09:00:00Z" },
+      { "id": "T-8", "projectId": "delta", "contractorId": "C-1003", "workedAt": "2026-12-15T15:00:00Z", "trackedSeconds": 10800, "activityPercent": 66, "status": "approved", "reviewedAt": "2026-12-21T16:00:00Z" },
+      { "id": "T-9", "projectId": "delta", "contractorId": "C-1003", "workedAt": "2026-12-17T15:00:00Z", "trackedSeconds": 5400, "activityPercent": 58, "status": "rejected", "reviewedAt": "2026-12-22T11:00:00Z" },
+      { "id": "T-10", "projectId": "delta", "contractorId": "C-1003", "workedAt": "2026-12-18T15:00:00Z", "trackedSeconds": 9000, "activityPercent": 71, "status": "approved", "reviewedAt": "2026-12-23T09:00:00Z" }
+    ]
+  },
+  "expectedCents": {
+    "C-1001": 16900,
+    "C-1002": 5400,
+    "C-1003": 32000
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+sbom.json
+.data/
+config/hubstaff.json
+config/spreadsheet-map.json
+*.csv
+dist/
+test-results/
+playwright-report/

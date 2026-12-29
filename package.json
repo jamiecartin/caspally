@@ -1,0 +1,42 @@
+{
+  "name": "caspally",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "description": "Checks a week of contractor work and pays it: review, pay runs, bonuses, appeals and payouts.",
+  "author": "Jamie Cartin",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "node --test \"packages/*/test/**/*.test.ts\" \"apps/*/test/**/*.test.ts\" \"scripts/test/**/*.test.ts\" \"db/test/**/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json && tsc -p apps/review-web/tsconfig.json && tsc -p apps/demo/tsconfig.json && tsc -p e2e/tsconfig.json",
+    "license-check": "node scripts/check-licenses.ts",
+    "config-check": "node scripts/check-config.ts",
+    "replay": "node scripts/replay.ts",
+    "test:browser": "playwright test",
+    "sbom": "npm sbom --sbom-format cyclonedx > sbom.json",
+    "check": "npm run license-check && npm run config-check && npm run typecheck && npm test",
+    "import:hubstaff": "node scripts/import-hubstaff.ts",
+    "import:spreadsheet": "node scripts/import-spreadsheet.ts",
+    "import:payout-accounts": "node scripts/import-payout-accounts.ts",
+    "dev:api": "CASPALLY_DEV_AUTH=1 CASPALLY_PAYRUN_JOB_MINUTES=15 CASPALLY_NOTIFY_SECONDS=60 CASPALLY_PAYOUT_SECONDS=60 node --watch apps/api/src/main.ts --seed",
+    "dev:web": "npm run dev -w @caspally/review-web",
+    "build:demo": "npm run build -w @caspally/demo",
+    "build:web": "npm run build -w @caspally/review-web",
+    "pay-run": "node scripts/pay-run.ts",
+    "payouts": "node apps/payouts/src/main.ts"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.3.16",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "24.19.4",
+    "@types/pg": "8.23.1",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "delta",
+  "name": "Delta",
+  "work": "Long-form writing",
+  "lead": "Example project lead",
+  "payTerms": [
+    { "id": "delta-2026-01", "effectiveFrom": "2026-01-01T00:00:00Z", "effectiveTo": "2026-12-01T00:00:00Z", "model": { "type": "hybrid", "guaranteed": "90.00", "hourly": "40.00" } },
+    { "id": "delta-2026-12", "effectiveFrom": "2026-12-01T00:00:00Z", "model": { "type": "hybrid", "guaranteed": "100.00", "hourly": "40.00" } }
+  ],
+  "review": { "autoApproveScore": 90, "spotCheckPercent": 10, "escalateAfterDays": 14 },
+  "tracking": { "screenshotWindowMinutes": 5, "screenshotRetentionDays": 90 },
+  "signedOff": { "by": null, "date": null }
+}

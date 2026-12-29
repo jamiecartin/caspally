@@ -1,0 +1,12 @@
+{
+  "id": "atlas",
+  "name": "Atlas",
+  "work": "Search relevance rating",
+  "lead": "Example project lead",
+  "payTerms": [
+    { "id": "atlas-2026-01", "effectiveFrom": "2026-01-01T00:00:00Z", "model": { "type": "hourly", "hourly": "22.00" } }
+  ],
+  "review": { "autoApproveScore": 90, "spotCheckPercent": 5, "escalateAfterDays": 14 },
+  "tracking": { "screenshotWindowMinutes": 5, "screenshotRetentionDays": 90 },
+  "signedOff": { "by": null, "date": null }
+}
