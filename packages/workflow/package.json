@@ -1,0 +1,17 @@
+{
+  "name": "@caspally/workflow",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Bonus requests and finance approval, contractor appeals, and the contractor portal's read models.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@caspally/db": "*",
+    "@caspally/notify": "*",
+    "@caspally/pay-engine": "*",
+    "@caspally/payrun": "*"
+  }
+}
