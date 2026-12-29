@@ -1,0 +1,18 @@
+{
+  "name": "@caspally/payouts",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Payouts: PayPal Payouts and Stripe Connect clients, webhook verification, and the payout service that sends, retries and reconciles approved payments.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@caspally/db": "*",
+    "@caspally/importers": "*",
+    "@caspally/notify": "*",
+    "@caspally/pay-engine": "*",
+    "@caspally/payrun": "*"
+  }
+}

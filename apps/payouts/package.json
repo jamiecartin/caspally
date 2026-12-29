@@ -1,0 +1,16 @@
+{
+  "name": "@caspally/payout-service",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Caspally payout service: the only process holding PayPal and Stripe credentials. Sends released payouts, checks pending ones, and receives provider webhooks.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.ts"
+  },
+  "dependencies": {
+    "@caspally/db": "*",
+    "@caspally/payouts": "*",
+    "fastify": "5.12.8"
+  }
+}
