@@ -1,0 +1,14 @@
+{
+  "name": "@caspally/notify",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Notifications for contractors and staff: in-app inbox, email settings, an outbox with daily digests, and the review-decision notifier.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@caspally/db": "*"
+  }
+}

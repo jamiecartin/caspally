@@ -1,0 +1,17 @@
+{
+  "name": "@caspally/payrun",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Weekly pay run: calculation from the database, lead confirmation, finance exceptions and holds, batch approval and shadow comparison.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@caspally/db": "*",
+    "@caspally/importers": "*",
+    "@caspally/notify": "*",
+    "@caspally/pay-engine": "*"
+  }
+}
